@@ -1,5 +1,6 @@
 <script lang="ts">
 	import Button from '$client/components/button/button.svelte';
+	import AsciiTide from '$client/components/ascii-tide/asciiTide.svelte';
 	import Game from '$client/components/game/game.svelte';
 	import type { Writable } from 'svelte/store';
 	import { getContext } from 'svelte';
@@ -21,6 +22,7 @@
 
 <div class="hero">
 	<div class="background">
+		<AsciiTide />
 		<Game />
 	</div>
 	<div class="content">

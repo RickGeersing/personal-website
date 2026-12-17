@@ -82,8 +82,7 @@
 	}
 
 	function update(ctx: CanvasRenderingContext2D) {
-		ctx.fillStyle = '#fff';
-		ctx.fillRect(0, 0, canvas.width, canvas.height);
+		ctx.clearRect(0, 0, canvas.width, canvas.height);
 
 		obstacles.forEach((obstacles) => {
 			obstacles.update(ctx);
@@ -111,6 +110,5 @@
 		position: fixed;
 		width: 100%;
 		height: 100%;
-		background-color: #fff;
 	}
 </style>
